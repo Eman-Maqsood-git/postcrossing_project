@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title> PostCrossing Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <h1> PostCrossing Dashboard</h1>
+    <p>Send, receive and track postcards around the world.</p>
+  </header>
+
+  <main class="grid">
+    <!-- Left Column -->
+    <div class="col">
+      <!-- Register -->
+      <section class="card">
+        <h2> Register User</h2>
+        <label>Username</label>
+        <input id="username" type="text" placeholder="e.g. maha123" />
+        <label>Email</label>
+        <input id="email" type="email" placeholder="you@example.com" />
+        <label>Country</label>
+        <input id="country" type="text" placeholder="Pakistan" />
+        <button onclick="registerUser()">Register</button>
+      </section>
+
+      <!-- Send Postcard -->
+      <section class="card">
+        <h2> Send Postcard</h2>
+        <label>Sender Username</label>
+        <input id="sender" type="text" placeholder="Type your username" />
+        <label>Postcard Code</label>
+        <input id="postcard_code" type="text" placeholder="e.g. PC001" />
+        <button onclick="sendPostcard()">Send</button>
+        <p id="sendResult" class="result"></p>
+      </section>
+    </div>
+
+    <!-- Right Column -->
+    <div class="col">
+      <!-- View Received -->
+      <section class="card">
+        <h2> View Received Postcards</h2>
+        <label>Receiver Username</label>
+        <input id="receiver_username" type="text" placeholder="username" />
+        <button onclick="viewReceived()">View Received</button>
+        <ul id="receivedList"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p> Built with Flask + MongoDB Atlas | PostCrossing Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
